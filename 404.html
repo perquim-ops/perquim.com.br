@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EFE6D8">
+  <title>Página não encontrada · Juliana Perquim</title>
+  <link rel="icon" href="dicas/favicon.svg" type="image/svg+xml">
+  <style>
+    @font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url("dicas/fonts/InstrumentSerif-Regular.ttf") format("truetype")}
+    @font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url("dicas/fonts/InstrumentSerif-Italic.ttf") format("truetype")}
+    @font-face{font-family:"Inter Tight";font-weight:100 900;font-display:swap;src:url("dicas/fonts/InterTight-VF.ttf") format("truetype")}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{background:#EFE6D8;color:#15110F;min-height:100vh;font-family:"Inter Tight",sans-serif;-webkit-font-smoothing:antialiased}
+    body{padding:18px 0 0 18px}
+    .tape{position:fixed;background:#EFE6D8;pointer-events:none}
+    .tape-left{left:0;top:0;bottom:0;width:18px;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 15px,#15110F 15px,#15110F 16px);opacity:.4}
+    .tape-top{left:0;top:0;right:0;height:18px;background-image:repeating-linear-gradient(to right,transparent 0,transparent 15px,#15110F 15px,#15110F 16px);opacity:.4}
+    main{max-width:40rem;margin:0 auto;padding:2.5rem 1.2rem 3rem}
+    .kicker{font-weight:700;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:#B5311F;margin-bottom:.4rem}
+    h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(2rem,8vw,3rem);line-height:1.06;letter-spacing:-.015em;-webkit-text-stroke:.022em currentColor}
+    h1 em{font-style:italic;color:#B5311F;-webkit-text-stroke:.022em currentColor}
+    .rule{width:3.2rem;height:3px;background:#B5311F;border:0;margin:.9rem 0}
+    p{font-size:1.05rem;line-height:1.5;margin:0 0 1.5rem;font-weight:400}
+    a{font-weight:700;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:#15110F;text-decoration:none;border-bottom:3px solid #B5311F;padding-bottom:.2rem}
+    a:hover{color:#B5311F}
+  </style>
+</head>
+<body>
+  <div class="tape tape-top" aria-hidden="true"></div>
+  <div class="tape tape-left" aria-hidden="true"></div>
+  <main>
+    <p class="kicker">Juliana Perquim</p>
+    <h1>Esta página não está neste <em>caderno</em>.</h1>
+    <hr class="rule">
+    <p>Volte ao índice e escolha uma dica disponível.</p>
+    <a href="dicas/">Ir para o caderno de dicas</a>
+  </main>
+</body>
+</html>
