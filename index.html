@@ -1,44 +1,373 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#EFE6D8">
-  <meta http-equiv="refresh" content="0; url=dicas/">
-  <link rel="canonical" href="dicas/">
-  <title>Caderno de dicas · Juliana Perquim</title>
-  <meta name="description" content="Caderno de dicas de Juliana Perquim. Prompts e usos de IA no trabalho, prontos para você copiar.">
-  <link rel="icon" href="dicas/favicon.svg" type="image/svg+xml">
-  <style>
-    @font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url("dicas/fonts/InstrumentSerif-Regular.ttf") format("truetype")}
-    @font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url("dicas/fonts/InstrumentSerif-Italic.ttf") format("truetype")}
-    @font-face{font-family:"Inter Tight";font-weight:100 900;font-display:swap;src:url("dicas/fonts/InterTight-VF.ttf") format("truetype")}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html,body{background:#EFE6D8;color:#15110F;min-height:100vh;font-family:"Inter Tight",sans-serif;-webkit-font-smoothing:antialiased}
-    body{padding:18px 0 0 18px}
-    .tape{position:fixed;background:#EFE6D8;pointer-events:none}
-    .tape-left{left:0;top:0;bottom:0;width:18px;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 15px,#15110F 15px,#15110F 16px);opacity:.4}
-    .tape-top{left:0;top:0;right:0;height:18px;background-image:repeating-linear-gradient(to right,transparent 0,transparent 15px,#15110F 15px,#15110F 16px);opacity:.4}
-    main{max-width:40rem;margin:0 auto;padding:2.5rem 1.2rem 3rem}
-    .kicker{font-weight:700;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:#B5311F;margin-bottom:.4rem}
-    h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.02;letter-spacing:-.015em;-webkit-text-stroke:.022em currentColor}
-    h1 em{font-style:italic;color:#B5311F;-webkit-text-stroke:.022em currentColor}
-    .rule{width:3.2rem;height:3px;background:#B5311F;border:0;margin:.9rem 0}
-    p{font-weight:700;font-size:1rem;letter-spacing:-.02em;line-height:1.4;margin:0 0 1.4rem}
-    a{font-weight:700;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:#15110F;text-decoration:none;border-bottom:3px solid #B5311F;padding-bottom:.2rem}
-    a:hover{color:#B5311F}
-  </style>
-  <script>location.replace("dicas/" + location.search + location.hash);</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perquim Tech, uma empresa de tecnologia que trabalha com pessoas</title>
+<meta name="description" content="Empresa de tecnologia em inteligência artificial, pessoas e psicologia organizacional. Recrutamento e seleção em escala e infraestrutura de R&S, com método e com a pessoa no centro.">
+<meta property="og:title" content="Perquim Tech, uma empresa de tecnologia que trabalha com pessoas">
+<meta property="og:description" content="Recrutamento e seleção em escala, infraestrutura de R&S e IA aplicada a pessoas, sem hype.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://perquim.com.br/">
+<meta property="og:image" content="https://perquim.com.br/assets/img/og-perquim.jpg">
+<meta name="theme-color" content="#F7F2E8">
+<link rel="icon" href="assets/img/jp-tijolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="tape tape-top" aria-hidden="true"></div>
-  <div class="tape tape-left" aria-hidden="true"></div>
-  <main>
-    <p class="kicker">Juliana Perquim</p>
-    <h1>Caderno de <em>dicas</em></h1>
-    <hr class="rule">
-    <p>IA no trabalho, na prática.</p>
-    <a href="dicas/">Entrar no caderno</a>
-  </main>
+<a class="pular" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="topo-in">
+    <a class="marca" href="#topo" aria-label="Perquim, início"><img src="assets/img/jp-tijolo.svg" alt="" width="34" height="34"><span>Perquim</span></a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#solucoes">Soluções</a><a href="#ia">IA</a><a href="#esteira">Método</a><a href="#capacidade">Capacidade</a><a href="#cases">Cases</a><a href="#quem-sou">Quem sou</a><a href="#conteudo">Conteúdo</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="topo-cta" data-whatsapp href="#contato">Falar no WhatsApp</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Abrir menu</span></button>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+<!-- HERO (v09, mosaico das soluções) -->
+<section class="hero grade" id="solucoes">
+  <div class="wrap">
+    <p class="rot hero-kicker">Tecnologia, IA, pessoas e psicologia organizacional</p>
+    <h1>Uma empresa de tecnologia que trabalha com <em class="acento">pessoas.</em></h1>
+    <div class="hero-meio">
+      <p class="hero-sub">Recrutamento e seleção em escala e infraestrutura de R&amp;S, com método e com a pessoa no centro.</p>
+      <a class="btn btn-tijolo" data-whatsapp href="#contato">Falar no WhatsApp <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="hero-blocos">
+      <a class="hb b-terracota" href="#edicao">
+        <p class="rot">01, R&amp;S em escala</p>
+        <svg class="glifo" viewBox="0 0 100 50" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="5" r="3"/><circle cx="15" cy="5" r="3"/><circle cx="25" cy="5" r="3"/><circle cx="35" cy="5" r="3"/><circle cx="45" cy="5" r="3"/><circle cx="55" cy="5" r="3"/><circle cx="65" cy="5" r="3"/><circle cx="75" cy="5" r="3"/><circle cx="85" cy="5" r="3"/><circle cx="95" cy="5" r="3"/><circle cx="5" cy="15" r="3"/><circle cx="15" cy="15" r="3"/><circle cx="25" cy="15" r="3"/><circle cx="35" cy="15" r="3"/><circle cx="45" cy="15" r="3"/><circle cx="55" cy="15" r="3"/><circle cx="65" cy="15" r="3"/><circle cx="75" cy="15" r="3"/><circle cx="85" cy="15" r="3"/><circle cx="95" cy="15" r="3"/><circle cx="5" cy="25" r="3"/><circle cx="15" cy="25" r="3"/><circle cx="25" cy="25" r="3"/><circle cx="35" cy="25" r="3"/><circle cx="45" cy="25" r="3"/><circle cx="55" cy="25" r="3"/><circle cx="65" cy="25" r="3"/><circle cx="75" cy="25" r="3"/><circle cx="85" cy="25" r="3"/><circle cx="95" cy="25" r="3"/><circle cx="5" cy="35" r="3"/><circle cx="15" cy="35" r="3"/><circle cx="25" cy="35" r="3"/><circle cx="35" cy="35" r="3"/><circle cx="45" cy="35" r="3"/><circle cx="55" cy="35" r="3"/><circle cx="65" cy="35" r="3"/><circle cx="75" cy="35" r="3"/><circle cx="85" cy="35" r="3"/><circle cx="95" cy="35" r="3"/><circle cx="5" cy="45" r="3"/><circle cx="15" cy="45" r="3"/><circle cx="25" cy="45" r="3"/><circle cx="35" cy="45" r="3"/><circle cx="45" cy="45" r="3"/><circle cx="55" cy="45" r="3"/><circle cx="65" cy="45" r="3"/><circle cx="75" cy="45" r="3"/><circle cx="85" cy="45" r="3"/><circle cx="95" cy="45" r="3"/></g></svg>
+        <h2>R&amp;S em escala</h2>
+        <p>Contratação em volume com padrão de qualidade.</p>
+      </a>
+      <a class="hb b-musgo" href="#esteira">
+        <p class="rot">02, Infraestrutura de R&amp;S</p>
+        <svg class="glifo" viewBox="0 0 130 50" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="15" width="26" height="20"/><rect x="52" y="15" width="26" height="20"/><rect x="102" y="15" width="26" height="20"/><path d="M28 25H52M78 25H102"/></svg>
+        <h2>Infraestrutura de R&amp;S</h2>
+        <p>Processo, ferramentas e dados montados para a sua operação.</p>
+      </a>
+      <a class="hb b-azul" href="#ia">
+        <p class="rot">03, IA aplicada a pessoas</p>
+        <svg class="glifo" viewBox="0 0 130 50" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="20" cy="25" r="14"/><path d="M34 25H60"/><circle cx="74" cy="25" r="14"/><circle cx="74" cy="25" r="5" fill="currentColor"/><path d="M88 25H120"/></svg>
+        <h2>IA aplicada a pessoas</h2>
+        <p>Automação onde ajuda, decisão humana onde importa.</p>
+      </a>
+      <a class="hb b-ocre" href="#processo">
+        <p class="rot">04, Psicologia organizacional</p>
+        <svg class="glifo" viewBox="0 0 130 50" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 44 C30 4, 60 4, 64 25 S94 46, 124 6"/><circle cx="64" cy="25" r="5" fill="currentColor"/></svg>
+        <h2>Psicologia organizacional</h2>
+        <p>Critério, comportamento e cultura na base de cada escolha.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PRIMEIRA PÁGINA (v10) -->
+<section class="jornal" id="edicao">
+  <div class="wrap">
+    <div class="jn-topo mono"><span>EDIÇÃO 01 &nbsp; PERQUIM.COM.BR</span><span>BRASIL, 2026</span></div>
+    <p class="jn-nome imp" aria-hidden="true">Perquim</p>
+    <p class="jn-sub rot"><span>Tecnologia</span><i>/</i><span>Inteligência artificial</span><i>/</i><span>Pessoas</span><i>/</i><span>Psicologia organizacional</span></p>
+    <div class="jn-grid">
+      <article class="jn-art">
+        <p class="rot jn-rot">Recrutamento e seleção em escala</p>
+        <h2>Contratar em volume pede <em class="acento">método,</em> não mais currículos.</h2>
+        <div class="jn-corpo">
+          <p>A Perquim Tech é uma empresa de tecnologia que constrói recrutamento e seleção em escala e a infraestrutura de R&amp;S por trás dele. A tecnologia organiza o volume e mede cada etapa. O método, apoiado em psicologia organizacional, define o critério. E a pessoa continua no centro, do anúncio da vaga ao primeiro dia.</p>
+          <p>Currículo mostra o passado em uma folha. Um processo bem desenhado mostra como alguém trabalha, decide e se relaciona. É isso que a seleção em escala precisa enxergar, mesmo com milhares de candidaturas.</p>
+        </div>
+        <a class="btn btn-tijolo" data-whatsapp href="#contato">Falar no WhatsApp <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <figure class="jn-foto">
+        <img src="assets/img/linha-bw.jpg" alt="Operários numa linha de montagem da Ford, em 1913" loading="lazy">
+        <figcaption class="mono">Linha de montagem, Ford, 1913. Domínio público. Escala sempre foi processo e gente.</figcaption>
+      </figure>
+      <aside class="jn-indice" aria-label="Nesta edição">
+        <p class="rot">Nesta edição</p>
+        <a href="#solucoes"><span class="mono">p.02</span>R&amp;S em escala</a>
+        <a href="#esteira"><span class="mono">p.03</span>Infraestrutura de R&amp;S</a>
+        <a href="#ia"><span class="mono">p.04</span>IA aplicada a pessoas</a>
+        <a href="#processo"><span class="mono">p.05</span>Psicologia organizacional</a>
+        <a class="jn-cap" href="#capacidade"><span class="rot">Capacidade</span><b class="imp">Método</b><span class="mono">esteira, tecnologia e critério</span></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- IA SEM HYPE (v08) -->
+<section class="ia" id="ia">
+  <div class="ia-cod grade-clara">
+    <div class="cod-cab mono"><span>01, IA aplicada</span><span>exemplo ilustrativo</span></div>
+    <div class="code mono" role="img" aria-label="Exemplo ilustrativo de configuração de um processo seletivo: a IA organiza, resume e sinaliza; pessoas revisam e decidem; a IA não decide quem é contratado.">
+      <div><span class="c"># perquim / selecao-com-ia.yml</span></div>
+      <div>&nbsp;</div>
+      <div><span class="k">vaga:</span><span class="s"> "Atendimento, operação de loja"</span></div>
+      <div><span class="k">volume:</span><span class="s"> alto, contínuo</span></div>
+      <div><span class="k">perfil:</span></div>
+      <div><span class="i">  - competências observáveis</span></div>
+      <div><span class="i">  - contexto real da operação</span></div>
+      <div><span class="k">triagem:</span></div>
+      <div><span class="k">  ia:</span><span class="s"> organiza, resume, sinaliza</span></div>
+      <div><span class="k">  pessoas:</span><span class="s"> revisam e decidem</span></div>
+      <div><span class="k">entrevista:</span><span class="s"> estruturada</span></div>
+      <div><span class="k">candidato:</span><span class="s"> retorno em todas as etapas</span></div>
+      <div><span class="k">ia_nao_faz:</span></div>
+      <div><span class="i">  - decidir quem é contratado</span></div>
+      <div><span class="i">  - descartar candidato sem revisão</span></div>
+      <div>&nbsp;</div>
+      <div><span class="c"># a máquina cuida do volume.</span></div>
+      <div><span class="c"># o critério e a decisão são humanos.</span></div>
+    </div>
+  </div>
+  <div class="ia-txt">
+    <p class="rot ia-rot">Recrutamento e seleção em escala</p>
+    <h2>IA aplicada a recrutamento e seleção. Sem <em class="acento">hype.</em></h2>
+    <p class="ia-lead">IA em seleção de pessoas só merece espaço se melhora o processo e deixa a decisão onde ela deve ficar: com gente. Por isso ela entra só onde ajuda de verdade, e nada além disso.</p>
+    <div class="ia-listas">
+      <div>
+        <h3 class="rot">O que a IA faz</h3>
+        <ul><li>Organiza e resume um grande volume de candidaturas</li><li>Sinaliza evidências ligadas aos critérios da vaga</li><li>Tira a tarefa repetitiva do caminho de quem recruta</li><li>Mantém o candidato informado em cada etapa</li></ul>
+      </div>
+      <div>
+        <h3 class="rot">O que fica com pessoas</h3>
+        <ul><li>Definir o perfil e o critério de cada vaga</li><li>Revisar o que a IA organizou</li><li>Entrevistar e avaliar</li><li>Decidir quem é contratado</li></ul>
+      </div>
+    </div>
+    <p class="ia-nota">Antes de colocar IA em qualquer etapa, testamos em pequeno, medimos e só então ampliamos. Sem promessa de mágica e sem caixa-preta: você sabe o que a tecnologia faz e quem responde pela decisão.</p>
+    <div class="botoes"><a class="btn btn-tijolo" data-whatsapp href="#contato">Falar no WhatsApp <span aria-hidden="true">&rarr;</span></a><a class="btn btn-linha" href="#esteira">Ver a esteira</a></div>
+  </div>
+</section>
+
+<!-- ESTEIRA (v06): elemento de assinatura -->
+<section class="sec sec-giz grade" id="esteira">
+  <div class="wrap">
+    <div class="sec-cab"><p class="rot">02, Método</p><p class="mono">sec.02 / esteira</p></div>
+    <div class="sec-intro largo">
+      <h2>Cada candidato é uma pessoa. Mesmo quando são <em class="acento">milhares.</em></h2>
+      <p>Isso é um método, não uma promessa. A seleção roda numa esteira: uma infraestrutura de tecnologia com inteligência artificial, validada, que traz velocidade, agilidade e precisão ao processo sem perder a qualidade na seleção de pessoas.</p>
+    </div>
+    <div class="fluxo"><svg class="fluxo-svg" viewBox="0 118 1320 332" role="img" aria-label="Esteira de seleção: muitos inscritos, menos pessoas a cada etapa, até a pessoa certa. Tecnologia e IA dão volume e velocidade, pessoas decidem."><path d="M270,250 C370.0,190 310.0,310 390,250" stroke="#8F877C" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/><path d="M590,250 C675.0,190 615.0,310 680,250" stroke="#8F877C" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/><path d="M880,250 C945.0,190 885.0,310 930,250" stroke="#8F877C" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/><circle class="d" cx="107.4" cy="173.2" r="4.2" fill="#15110F" opacity="0.71"/><circle class="d" cx="46.5" cy="257.9" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="43.0" cy="251.6" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="133.9" cy="155.4" r="4.2" fill="#15110F" opacity="0.40"/><circle class="d" cx="131.7" cy="321.9" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="83.0" cy="278.0" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="168.7" cy="227.3" r="4.2" fill="#15110F" opacity="0.89"/><circle class="d" cx="40.3" cy="328.9" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="63.9" cy="165.9" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="226.5" cy="179.8" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="183.6" cy="221.9" r="4.2" fill="#15110F" opacity="0.65"/><circle class="d" cx="44.2" cy="153.1" r="4.2" fill="#15110F" opacity="0.46"/><circle class="d" cx="193.7" cy="234.1" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="170.7" cy="239.7" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="221.2" cy="293.8" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="168.0" cy="255.5" r="4.2" fill="#15110F" opacity="0.83"/><circle class="d" cx="205.5" cy="203.3" r="4.2" fill="#15110F" opacity="0.89"/><circle class="d" cx="57.6" cy="232.0" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="65.8" cy="247.6" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="190.7" cy="308.2" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="240.9" cy="209.0" r="4.2" fill="#15110F" opacity="0.73"/><circle class="d" cx="172.8" cy="267.6" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="232.3" cy="347.8" r="4.2" fill="#15110F" opacity="0.61"/><circle class="d" cx="189.7" cy="153.3" r="4.2" fill="#15110F" opacity="0.74"/><circle class="d" cx="185.6" cy="358.5" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="97.9" cy="224.9" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="34.5" cy="241.6" r="4.2" fill="#15110F" opacity="0.44"/><circle class="d" cx="57.3" cy="153.0" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="60.3" cy="194.5" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="239.9" cy="157.7" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="162.0" cy="334.3" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="238.1" cy="201.3" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="115.8" cy="334.5" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="65.5" cy="178.8" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="85.5" cy="246.7" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="92.6" cy="140.9" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="118.4" cy="264.6" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="196.1" cy="253.4" r="4.2" fill="#15110F" opacity="0.69"/><circle class="d" cx="192.6" cy="151.9" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="217.8" cy="332.4" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="124.0" cy="227.8" r="4.2" fill="#15110F" opacity="0.41"/><circle class="d" cx="182.5" cy="153.7" r="4.2" fill="#15110F" opacity="0.39"/><circle class="d" cx="79.5" cy="175.7" r="4.2" fill="#15110F" opacity="0.54"/><circle class="d" cx="41.7" cy="140.1" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="53.6" cy="220.0" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="240.6" cy="275.1" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="90.0" cy="216.4" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="58.7" cy="326.8" r="4.2" fill="#15110F" opacity="0.90"/><circle class="d" cx="141.8" cy="246.4" r="4.2" fill="#15110F" opacity="0.40"/><circle class="d" cx="53.7" cy="215.4" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="229.6" cy="175.5" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="259.1" cy="256.2" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="160.4" cy="145.9" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="265.8" cy="329.9" r="4.2" fill="#15110F" opacity="0.73"/><circle class="d" cx="92.2" cy="220.7" r="4.2" fill="#15110F" opacity="0.44"/><circle class="d" cx="215.8" cy="257.2" r="4.2" fill="#15110F" opacity="0.78"/><circle class="d" cx="108.8" cy="189.1" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="267.4" cy="327.6" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="227.0" cy="302.8" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="154.3" cy="218.2" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="35.8" cy="201.5" r="4.2" fill="#15110F" opacity="0.49"/><circle class="d" cx="196.6" cy="350.4" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="255.8" cy="357.4" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="117.2" cy="188.5" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="76.6" cy="185.0" r="4.2" fill="#15110F" opacity="0.69"/><circle class="d" cx="246.9" cy="324.9" r="4.2" fill="#15110F" opacity="0.61"/><circle class="d" cx="187.0" cy="315.9" r="4.2" fill="#15110F" opacity="0.40"/><circle class="d" cx="188.9" cy="340.2" r="4.2" fill="#15110F" opacity="0.78"/><circle class="d" cx="210.5" cy="245.2" r="4.2" fill="#15110F" opacity="0.45"/><circle class="d" cx="220.0" cy="213.2" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="264.1" cy="227.1" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="258.1" cy="299.5" r="4.2" fill="#15110F" opacity="0.44"/><circle class="d" cx="59.7" cy="173.3" r="4.2" fill="#15110F" opacity="0.85"/><circle class="d" cx="224.2" cy="172.2" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="266.2" cy="284.6" r="4.2" fill="#15110F" opacity="0.54"/><circle class="d" cx="161.8" cy="168.8" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="264.0" cy="282.9" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="254.9" cy="235.4" r="4.2" fill="#15110F" opacity="0.83"/><circle class="d" cx="228.9" cy="186.4" r="4.2" fill="#15110F" opacity="0.49"/><circle class="d" cx="99.9" cy="192.9" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="91.8" cy="232.2" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="249.2" cy="217.8" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="170.2" cy="338.9" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="251.1" cy="250.4" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="155.7" cy="144.1" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="73.3" cy="140.9" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="70.7" cy="244.2" r="4.2" fill="#15110F" opacity="0.75"/><circle class="d" cx="163.7" cy="211.7" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="163.4" cy="312.5" r="4.2" fill="#15110F" opacity="0.41"/><circle class="d" cx="164.6" cy="194.7" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="215.9" cy="251.7" r="4.2" fill="#15110F" opacity="0.66"/><circle class="d" cx="212.9" cy="340.7" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="177.2" cy="251.2" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="196.6" cy="239.5" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="144.7" cy="347.1" r="4.2" fill="#15110F" opacity="0.73"/><circle class="d" cx="241.1" cy="347.3" r="4.2" fill="#15110F" opacity="0.49"/><circle class="d" cx="164.4" cy="347.5" r="4.2" fill="#15110F" opacity="0.81"/><circle class="d" cx="62.2" cy="166.8" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="46.6" cy="192.9" r="4.2" fill="#15110F" opacity="0.39"/><circle class="d" cx="191.0" cy="312.5" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="66.4" cy="297.5" r="4.2" fill="#15110F" opacity="0.71"/><circle class="d" cx="63.6" cy="334.2" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="82.1" cy="349.6" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="146.9" cy="357.8" r="4.2" fill="#15110F" opacity="0.81"/><circle class="d" cx="68.1" cy="234.9" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="111.1" cy="183.1" r="4.2" fill="#15110F" opacity="0.53"/><circle class="d" cx="203.8" cy="144.3" r="4.2" fill="#15110F" opacity="0.65"/><circle class="d" cx="135.6" cy="144.0" r="4.2" fill="#15110F" opacity="0.53"/><circle class="d" cx="180.0" cy="252.7" r="4.2" fill="#15110F" opacity="0.39"/><circle class="d" cx="267.4" cy="313.4" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="54.4" cy="198.4" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="217.5" cy="199.5" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="131.2" cy="340.5" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="91.6" cy="172.9" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="167.1" cy="294.1" r="4.2" fill="#15110F" opacity="0.40"/><circle class="d" cx="42.9" cy="291.4" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="46.5" cy="346.4" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="223.0" cy="158.4" r="4.2" fill="#15110F" opacity="0.82"/><circle class="d" cx="45.1" cy="329.8" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="111.1" cy="261.7" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="93.8" cy="168.4" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="86.7" cy="164.1" r="4.2" fill="#15110F" opacity="0.44"/><circle class="d" cx="41.2" cy="184.4" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="102.8" cy="307.1" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="150.0" cy="179.1" r="4.2" fill="#15110F" opacity="0.54"/><circle class="d" cx="33.4" cy="195.1" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="206.4" cy="261.2" r="4.2" fill="#15110F" opacity="0.45"/><circle class="d" cx="143.9" cy="345.6" r="4.2" fill="#15110F" opacity="0.41"/><circle class="d" cx="227.2" cy="235.1" r="4.2" fill="#15110F" opacity="0.62"/><circle class="d" cx="231.0" cy="226.5" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="195.4" cy="356.1" r="4.2" fill="#15110F" opacity="0.54"/><circle class="d" cx="230.4" cy="295.5" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="126.9" cy="216.5" r="4.2" fill="#15110F" opacity="0.38"/><circle class="d" cx="60.4" cy="155.6" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="90.9" cy="175.9" r="4.2" fill="#15110F" opacity="0.40"/><circle class="d" cx="232.6" cy="331.5" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="97.2" cy="193.3" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="140.2" cy="174.7" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="92.7" cy="351.6" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="161.4" cy="193.8" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="103.9" cy="218.4" r="4.2" fill="#15110F" opacity="0.35"/><circle class="d" cx="121.4" cy="244.4" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="77.6" cy="251.0" r="4.2" fill="#15110F" opacity="0.35"/><circle class="d" cx="92.9" cy="159.7" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="39.1" cy="144.9" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="85.3" cy="268.8" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="210.6" cy="284.7" r="4.2" fill="#15110F" opacity="0.74"/><circle class="d" cx="241.7" cy="225.7" r="4.2" fill="#15110F" opacity="0.53"/><circle class="d" cx="267.3" cy="172.9" r="4.2" fill="#15110F" opacity="0.75"/><circle class="d" cx="184.7" cy="149.6" r="4.2" fill="#15110F" opacity="0.81"/><circle class="d" cx="244.9" cy="278.0" r="4.2" fill="#15110F" opacity="0.75"/><circle class="d" cx="225.6" cy="170.6" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="151.1" cy="323.7" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="229.0" cy="268.5" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="194.3" cy="292.5" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="36.5" cy="169.3" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="54.4" cy="323.9" r="4.2" fill="#15110F" opacity="0.66"/><circle class="d" cx="180.9" cy="277.8" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="147.4" cy="140.7" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="210.1" cy="250.7" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="188.6" cy="154.5" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="90.0" cy="156.4" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="205.5" cy="185.1" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="265.1" cy="248.7" r="4.2" fill="#15110F" opacity="0.56"/><circle class="d" cx="144.9" cy="290.4" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="178.3" cy="281.4" r="4.2" fill="#15110F" opacity="0.39"/><circle class="d" cx="64.7" cy="195.9" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="102.7" cy="264.9" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="43.7" cy="199.1" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="196.5" cy="288.7" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="154.0" cy="242.2" r="4.2" fill="#15110F" opacity="0.61"/><circle class="d" cx="57.7" cy="336.6" r="4.2" fill="#15110F" opacity="0.46"/><circle class="d" cx="265.7" cy="346.0" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="140.1" cy="320.4" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="137.8" cy="199.1" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="257.8" cy="186.4" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="63.3" cy="255.3" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="61.1" cy="320.4" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="243.6" cy="294.7" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="246.2" cy="247.0" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="29.9" cy="248.2" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="102.1" cy="171.0" r="4.2" fill="#15110F" opacity="0.54"/><circle class="d" cx="105.5" cy="324.9" r="4.2" fill="#15110F" opacity="0.35"/><circle class="d" cx="210.7" cy="324.6" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="253.2" cy="296.9" r="4.2" fill="#15110F" opacity="0.85"/><circle class="d" cx="99.1" cy="221.9" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="270.7" cy="269.6" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="132.6" cy="200.5" r="4.2" fill="#15110F" opacity="0.38"/><circle class="d" cx="53.6" cy="323.6" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="255.4" cy="194.9" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="152.7" cy="181.8" r="4.2" fill="#15110F" opacity="0.56"/><circle class="d" cx="260.4" cy="334.5" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="181.7" cy="341.0" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="161.9" cy="298.3" r="4.2" fill="#15110F" opacity="0.38"/><circle class="d" cx="206.2" cy="239.2" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="185.0" cy="203.0" r="4.2" fill="#15110F" opacity="0.38"/><circle class="d" cx="253.3" cy="168.0" r="4.2" fill="#15110F" opacity="0.61"/><circle class="d" cx="112.2" cy="205.5" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="265.3" cy="197.2" r="4.2" fill="#15110F" opacity="0.71"/><circle class="d" cx="101.8" cy="262.6" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="69.5" cy="175.6" r="4.2" fill="#15110F" opacity="0.46"/><circle class="d" cx="248.2" cy="249.4" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="248.3" cy="359.2" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="62.8" cy="182.3" r="4.2" fill="#15110F" opacity="0.40"/><circle class="d" cx="111.8" cy="160.0" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="91.5" cy="265.3" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="210.4" cy="230.8" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="155.8" cy="222.9" r="4.2" fill="#15110F" opacity="0.54"/><circle class="d" cx="44.0" cy="201.1" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="59.5" cy="250.7" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="237.8" cy="187.5" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="89.1" cy="227.9" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="259.9" cy="326.7" r="4.2" fill="#15110F" opacity="0.83"/><circle class="d" cx="34.3" cy="147.1" r="4.2" fill="#15110F" opacity="0.74"/><circle class="d" cx="245.8" cy="244.1" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="29.0" cy="226.1" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="228.8" cy="328.2" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="89.1" cy="164.0" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="155.4" cy="290.1" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="203.7" cy="282.4" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="139.7" cy="261.3" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="218.3" cy="191.2" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="185.2" cy="206.8" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="89.9" cy="280.0" r="4.2" fill="#15110F" opacity="0.73"/><circle class="d" cx="56.1" cy="155.5" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="170.1" cy="225.4" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="174.5" cy="142.3" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="140.5" cy="351.0" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="242.9" cy="244.6" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="88.8" cy="351.3" r="4.2" fill="#15110F" opacity="0.74"/><circle class="d" cx="103.4" cy="144.8" r="4.2" fill="#15110F" opacity="0.62"/><circle class="d" cx="192.2" cy="232.4" r="4.2" fill="#15110F" opacity="0.49"/><circle class="d" cx="190.5" cy="343.5" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="37.3" cy="214.4" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="194.2" cy="183.6" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="207.9" cy="251.1" r="4.2" fill="#15110F" opacity="0.46"/><circle class="d" cx="263.7" cy="208.6" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="84.9" cy="188.7" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="100.4" cy="349.4" r="4.2" fill="#15110F" opacity="0.62"/><circle class="d" cx="74.3" cy="189.1" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="497.3" cy="317.3" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="452.4" cy="206.9" r="4.2" fill="#15110F" opacity="0.89"/><circle class="d" cx="410.9" cy="182.8" r="4.2" fill="#15110F" opacity="0.38"/><circle class="d" cx="452.4" cy="309.7" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="508.4" cy="324.6" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="441.8" cy="202.8" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="510.6" cy="179.8" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="450.0" cy="231.1" r="4.2" fill="#15110F" opacity="0.53"/><circle class="d" cx="415.4" cy="175.4" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="445.5" cy="318.3" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="546.6" cy="206.1" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="523.1" cy="298.3" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="395.6" cy="246.0" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="539.2" cy="204.0" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="535.5" cy="179.5" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="521.5" cy="290.0" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="393.3" cy="184.4" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="429.9" cy="287.1" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="443.4" cy="215.8" r="4.2" fill="#15110F" opacity="0.88"/><circle class="d" cx="489.3" cy="214.3" r="4.2" fill="#15110F" opacity="0.74"/><circle class="d" cx="439.7" cy="216.3" r="4.2" fill="#15110F" opacity="0.35"/><circle class="d" cx="512.2" cy="312.5" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="543.1" cy="178.6" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="465.9" cy="318.5" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="451.3" cy="212.7" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="468.9" cy="314.2" r="4.2" fill="#15110F" opacity="0.45"/><circle class="d" cx="519.9" cy="285.8" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="515.0" cy="266.1" r="4.2" fill="#15110F" opacity="0.53"/><circle class="d" cx="440.2" cy="229.3" r="4.2" fill="#15110F" opacity="0.78"/><circle class="d" cx="400.5" cy="204.6" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="428.3" cy="184.7" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="478.7" cy="223.9" r="4.2" fill="#15110F" opacity="0.89"/><circle class="d" cx="533.3" cy="323.2" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="401.4" cy="189.5" r="4.2" fill="#15110F" opacity="0.62"/><circle class="d" cx="504.6" cy="242.0" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="456.3" cy="268.0" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="510.9" cy="302.0" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="407.5" cy="301.1" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="481.0" cy="230.9" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="420.4" cy="212.1" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="412.8" cy="307.6" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="441.3" cy="234.4" r="4.2" fill="#15110F" opacity="0.90"/><circle class="d" cx="471.2" cy="209.7" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="495.3" cy="323.6" r="4.2" fill="#15110F" opacity="0.41"/><circle class="d" cx="465.8" cy="297.9" r="4.2" fill="#15110F" opacity="0.81"/><circle class="d" cx="538.4" cy="181.1" r="4.2" fill="#15110F" opacity="0.51"/><circle class="d" cx="407.2" cy="203.4" r="4.2" fill="#15110F" opacity="0.89"/><circle class="d" cx="483.7" cy="314.5" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="530.4" cy="242.4" r="4.2" fill="#15110F" opacity="0.49"/><circle class="d" cx="515.8" cy="316.9" r="4.2" fill="#15110F" opacity="0.41"/><circle class="d" cx="485.9" cy="268.0" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="448.3" cy="196.2" r="4.2" fill="#15110F" opacity="0.46"/><circle class="d" cx="429.6" cy="264.9" r="4.2" fill="#15110F" opacity="0.71"/><circle class="d" cx="421.1" cy="176.7" r="4.2" fill="#15110F" opacity="0.53"/><circle class="d" cx="499.4" cy="202.8" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="421.1" cy="294.3" r="4.2" fill="#15110F" opacity="0.65"/><circle class="d" cx="397.9" cy="190.2" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="478.3" cy="270.9" r="4.2" fill="#15110F" opacity="0.40"/><circle class="d" cx="414.5" cy="279.3" r="4.2" fill="#15110F" opacity="0.58"/><circle class="d" cx="434.2" cy="221.1" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="439.0" cy="260.0" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="456.2" cy="304.6" r="4.2" fill="#15110F" opacity="0.90"/><circle class="d" cx="447.5" cy="204.6" r="4.2" fill="#15110F" opacity="0.75"/><circle class="d" cx="421.1" cy="175.9" r="4.2" fill="#15110F" opacity="0.85"/><circle class="d" cx="457.4" cy="298.1" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="533.2" cy="244.1" r="4.2" fill="#15110F" opacity="0.44"/><circle class="d" cx="389.9" cy="257.7" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="537.6" cy="188.4" r="4.2" fill="#15110F" opacity="0.69"/><circle class="d" cx="448.7" cy="250.7" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="434.2" cy="253.2" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="405.5" cy="248.6" r="4.2" fill="#15110F" opacity="0.79"/><circle class="d" cx="547.0" cy="204.6" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="543.1" cy="321.3" r="4.2" fill="#15110F" opacity="0.62"/><circle class="d" cx="396.3" cy="313.9" r="4.2" fill="#15110F" opacity="0.56"/><circle class="d" cx="536.7" cy="268.1" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="413.9" cy="292.9" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="454.2" cy="302.0" r="4.2" fill="#15110F" opacity="0.81"/><circle class="d" cx="417.7" cy="207.7" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="473.0" cy="232.5" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="428.3" cy="283.7" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="394.3" cy="259.4" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="393.8" cy="300.7" r="4.2" fill="#15110F" opacity="0.41"/><circle class="d" cx="486.4" cy="257.5" r="4.2" fill="#15110F" opacity="0.69"/><circle class="d" cx="438.0" cy="238.0" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="457.7" cy="273.8" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="459.8" cy="178.5" r="4.2" fill="#15110F" opacity="0.69"/><circle class="d" cx="468.3" cy="210.3" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="516.2" cy="243.7" r="4.2" fill="#15110F" opacity="0.45"/><circle class="d" cx="465.6" cy="191.1" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="458.5" cy="188.8" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="471.7" cy="181.1" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="401.1" cy="285.0" r="4.2" fill="#15110F" opacity="0.78"/><circle class="d" cx="471.9" cy="183.1" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="449.8" cy="317.6" r="4.2" fill="#15110F" opacity="0.42"/><circle class="d" cx="528.9" cy="324.4" r="4.2" fill="#15110F" opacity="0.75"/><circle class="d" cx="522.0" cy="204.1" r="4.2" fill="#15110F" opacity="0.89"/><circle class="d" cx="468.7" cy="318.5" r="4.2" fill="#15110F" opacity="0.85"/><circle class="d" cx="414.7" cy="293.3" r="4.2" fill="#15110F" opacity="0.86"/><circle class="d" cx="398.3" cy="227.6" r="4.2" fill="#15110F" opacity="0.77"/><circle class="d" cx="413.7" cy="309.5" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="522.1" cy="196.5" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="539.3" cy="206.2" r="4.2" fill="#15110F" opacity="0.49"/><circle class="d" cx="471.0" cy="222.9" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="417.5" cy="199.2" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="499.6" cy="309.3" r="4.2" fill="#15110F" opacity="0.44"/><circle class="d" cx="517.0" cy="192.3" r="4.2" fill="#15110F" opacity="0.64"/><circle class="d" cx="492.5" cy="229.0" r="4.2" fill="#15110F" opacity="0.83"/><circle class="d" cx="479.1" cy="262.0" r="4.2" fill="#15110F" opacity="0.84"/><circle class="d" cx="404.8" cy="323.9" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="452.6" cy="294.7" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="808.6" cy="257.0" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="786.2" cy="244.8" r="4.2" fill="#15110F" opacity="0.45"/><circle class="d" cx="784.1" cy="209.3" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="735.6" cy="262.5" r="4.2" fill="#15110F" opacity="0.89"/><circle class="d" cx="768.5" cy="264.7" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="710.7" cy="208.0" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="771.5" cy="243.9" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="799.2" cy="216.9" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="775.2" cy="207.0" r="4.2" fill="#15110F" opacity="0.35"/><circle class="d" cx="745.6" cy="214.6" r="4.2" fill="#15110F" opacity="0.55"/><circle class="d" cx="732.7" cy="257.5" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="730.7" cy="261.2" r="4.2" fill="#15110F" opacity="0.61"/><circle class="d" cx="723.8" cy="289.3" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="725.3" cy="213.6" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="796.8" cy="275.4" r="4.2" fill="#15110F" opacity="0.57"/><circle class="d" cx="736.7" cy="206.0" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="766.2" cy="236.5" r="4.2" fill="#15110F" opacity="0.71"/><circle class="d" cx="754.4" cy="289.3" r="4.2" fill="#15110F" opacity="0.75"/><circle class="d" cx="735.1" cy="286.3" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="763.1" cy="241.5" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="716.3" cy="275.1" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="765.0" cy="289.7" r="4.2" fill="#15110F" opacity="0.43"/><circle class="d" cx="730.3" cy="259.7" r="4.2" fill="#15110F" opacity="0.63"/><circle class="d" cx="774.0" cy="278.2" r="4.2" fill="#15110F" opacity="0.45"/><circle class="d" cx="741.1" cy="232.0" r="4.2" fill="#15110F" opacity="0.38"/><circle class="d" cx="798.5" cy="275.5" r="4.2" fill="#15110F" opacity="0.74"/><circle class="d" cx="711.1" cy="281.0" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="756.6" cy="271.8" r="4.2" fill="#15110F" opacity="0.60"/><circle class="d" cx="732.9" cy="214.5" r="4.2" fill="#15110F" opacity="0.48"/><circle class="d" cx="714.3" cy="235.2" r="4.2" fill="#15110F" opacity="0.76"/><circle class="d" cx="779.3" cy="281.1" r="4.2" fill="#15110F" opacity="0.74"/><circle class="d" cx="736.8" cy="254.8" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="788.6" cy="252.1" r="4.2" fill="#15110F" opacity="0.50"/><circle class="d" cx="774.1" cy="291.9" r="4.2" fill="#15110F" opacity="0.47"/><circle class="d" cx="797.6" cy="206.4" r="4.2" fill="#15110F" opacity="0.49"/><circle class="d" cx="733.9" cy="271.9" r="4.2" fill="#15110F" opacity="0.87"/><circle class="d" cx="784.4" cy="234.4" r="4.2" fill="#15110F" opacity="0.83"/><circle class="d" cx="743.0" cy="226.5" r="4.2" fill="#15110F" opacity="0.85"/><circle class="d" cx="772.9" cy="267.4" r="4.2" fill="#15110F" opacity="0.72"/><circle class="d" cx="807.4" cy="247.3" r="4.2" fill="#15110F" opacity="0.81"/><circle class="d" cx="779.6" cy="282.2" r="4.2" fill="#15110F" opacity="0.59"/><circle class="d" cx="782.2" cy="256.3" r="4.2" fill="#15110F" opacity="0.52"/><circle class="d" cx="997.3" cy="254.9" r="4.2" fill="#15110F" opacity="0.39"/><circle class="d" cx="1028.1" cy="235.8" r="4.2" fill="#15110F" opacity="0.36"/><circle class="d" cx="992.7" cy="267.2" r="4.2" fill="#15110F" opacity="0.54"/><circle class="d" cx="994.2" cy="231.1" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="1018.5" cy="255.4" r="4.2" fill="#15110F" opacity="0.73"/><circle class="d" cx="1020.4" cy="232.6" r="4.2" fill="#15110F" opacity="0.67"/><circle class="d" cx="1004.0" cy="262.7" r="4.2" fill="#15110F" opacity="0.80"/><circle class="d" cx="1027.2" cy="232.6" r="4.2" fill="#15110F" opacity="0.83"/><circle class="d" cx="1028.2" cy="267.8" r="4.2" fill="#15110F" opacity="0.41"/><circle class="d" cx="997.1" cy="234.5" r="4.2" fill="#15110F" opacity="0.37"/><circle class="d" cx="1025.3" cy="262.5" r="4.2" fill="#15110F" opacity="0.70"/><circle class="d" cx="1024.3" cy="255.3" r="4.2" fill="#15110F" opacity="0.51"/><path d="M1070,250 L1150,250" stroke="#B5311F" stroke-width="2"/><circle cx="1210" cy="250" r="50" fill="#D4764B"/><circle cx="1210" cy="234" r="13" fill="#15110F"/><path d="M1186,276 a24,20 0 0 1 48,0" fill="#15110F"/><text x="150" y="414" text-anchor="middle" class="fx-rot">INSCRITOS</text><text x="470" y="414" text-anchor="middle" class="fx-rot">TRIAGEM</text><text x="760" y="414" text-anchor="middle" class="fx-rot">ENTREVISTA</text><text x="1010" y="414" text-anchor="middle" class="fx-rot">DECISÃO</text><text x="1210" y="414" text-anchor="middle" class="fx-rot" fill="#B5311F">A PESSOA CERTA</text></svg><p class="fluxo-leg" aria-hidden="true"><span>Inscritos</span><i>&rarr;</i><span>Triagem</span><i>&rarr;</i><span>Entrevista</span><i>&rarr;</i><span>Decisão</span><i>&rarr;</i><span>A pessoa certa</span></p></div>
+    <p class="mono nota-num">// a esteira reduz o volume etapa a etapa. A decisão final é sempre de pessoas.</p>
+    <div class="pilares">
+      <div style="background:var(--ocre)"><p class="rot">Velocidade</p><p>A tecnologia absorve o volume e tira a fila do caminho.</p></div>
+      <div style="background:var(--salvia)"><p class="rot">Agilidade</p><p>Cada etapa tem dono, prazo e retorno. O processo se ajusta rápido quando a vaga muda.</p></div>
+      <div style="background:var(--azul)"><p class="rot">Precisão</p><p>Critérios iguais para todos, evidências registradas e revisão humana em cada decisão.</p></div>
+      <div style="background:var(--terracota)"><p class="rot">Qualidade</p><p>A escala nunca vira desculpa. A decisão final é sempre de pessoas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO TRABALHAMOS -->
+<section class="sec sec-claro grade" id="processo">
+  <div class="wrap">
+    <div class="sec-cab"><p class="rot">03, Como trabalhamos</p><p class="mono">sec.03 / processo</p></div>
+    <div class="metodo-topo">
+      <div class="sec-intro">
+        <h2>O processo vem antes da <em class="acento">ferramenta.</em></h2>
+        <p>Antes de falar de sistema ou de IA, entendemos como a sua empresa contrata hoje, onde o processo trava e quem sente isso no dia a dia. A tecnologia entra depois, cortada na medida da operação.</p>
+        <dl class="principios">
+          <div><dt>A IA organiza o volume. Pessoas decidem.</dt><dd>A tecnologia cuida da parte repetitiva. Critério e decisão ficam com gente.</dd></div>
+          <div><dt>Critério explícito, não palpite.</dt><dd>Cada vaga tem competências definidas, avaliadas do mesmo jeito para todos.</dd></div>
+          <div><dt>O candidato também é atendido.</dt><dd>Retorno em todas as etapas, inclusive para quem não segue no processo.</dd></div>
+          <div><dt>Sob medida, nunca genérico.</dt><dd>O processo é cortado para a sua operação, como uma peça de alfaiataria.</dd></div>
+        </dl>
+      </div>
+      <figure class="painel" aria-label="Exemplo ilustrativo de painel de processo seletivo">
+        <div class="painel-barra"><i></i><i></i><i></i><span class="mono">perquim / processos / operacao-de-loja</span></div>
+        <div class="painel-corpo">
+          <p class="rot cinza">Processo seletivo, exemplo</p>
+          <p class="painel-tit">Operador(a) de loja, operação de varejo</p>
+          <div class="painel-cols">
+            <div style="background:var(--giz)"><span class="rot">Inscritos</span><b>Volume</b></div>
+            <div style="background:var(--areia)"><span class="rot">Triagem</span><b>IA + revisão</b></div>
+            <div style="background:var(--salvia)"><span class="rot">Entrevista</span><b>Estruturada</b></div>
+            <div style="background:var(--ocre)"><span class="rot">Decisão</span><b>Humana</b></div>
+          </div>
+          <div class="painel-card">
+            <div class="painel-linha"><span class="rot">Candidata 0142</span><span class="mono verde">etapa: entrevista estruturada</span></div>
+            <p class="mono cinza">critério</p><p>Atendimento sob pressão</p>
+            <p class="mono cinza">evidência</p><p>Contou, com contexto, como organizou uma fila de clientes num dia de sistema fora do ar.</p>
+            <div class="nota"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span class="mono">4 / 5</span></div>
+          </div>
+          <div class="painel-log mono">
+            <p><span>09:12</span> triagem: perfis organizados pela IA, revisados por recrutadora</p>
+            <p><span>11:40</span> candidata recebeu retorno e horário da entrevista</p>
+            <p><span>15:05</span> entrevista estruturada, roteiro por competência</p>
+            <p><span class="tj">--:--</span> decisão: com a liderança da vaga</p>
+          </div>
+        </div>
+        <figcaption class="mono painel-rodape"><span>// a decisão final é sempre humana</span><span>dados ilustrativos</span></figcaption>
+      </figure>
+    </div>
+    <ol class="etapas">
+      <li><span class="mono">01</span><h3>Diagnóstico</h3><p>Mapeamos como a contratação acontece hoje: volume, prazos, gargalos, ferramentas e as pessoas envolvidas.</p></li>
+      <li><span class="mono">02</span><h3>Desenho</h3><p>Definimos perfis, critérios de avaliação e a jornada do candidato, etapa por etapa.</p></li>
+      <li><span class="mono">03</span><h3>Infraestrutura</h3><p>Montamos as ferramentas, as automações e os pontos de IA que o processo pede. Nada além disso.</p></li>
+      <li><span class="mono">04</span><h3>Operação</h3><p>Rodamos a seleção em escala com você, com acompanhamento próximo e ajuste rápido.</p></li>
+      <li><span class="mono">05</span><h3>Medida</h3><p>Acompanhamos prazo, qualidade da contratação e experiência do candidato, e ajustamos o processo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CAPACIDADE -->
+<section class="sec sec-papel grade" id="capacidade">
+  <div class="wrap">
+    <div class="sec-cab"><p class="rot">04, Capacidade</p><p class="mono">sec.04 / volume</p></div>
+    <div class="sec-intro largo">
+      <h2>Estrutura para contratar em <em class="acento">volume.</em></h2>
+      <p>A operação foi montada para processos seletivos de alto volume, sem perder o cuidado em cada etapa. O que sustenta isso não é um número na tela: é método, esteira, tecnologia e critério, juntos.</p>
+    </div>
+    <div class="numeros">
+      <div class="num" style="background:var(--ocre)"><b>Método</b><span class="rot">processo desenhado antes da ferramenta</span></div>
+      <div class="num" style="background:var(--salvia)"><b>Esteira</b><span class="rot">etapas claras, do inscrito à decisão</span></div>
+      <div class="num" style="background:var(--azul)"><b>Tecnologia</b><span class="rot">IA e automação onde o volume pede</span></div>
+      <div class="num" style="background:var(--areia)"><b>Critério</b><span class="rot">avaliação igual para todos, decisão humana</span></div>
+    </div>
+    <div class="para-quem">
+      <h3 class="rot">Para quem trabalhamos</h3>
+      <ul>
+        <li><b>Pequenas e médias empresas</b> que precisam organizar a contratação antes de crescer.</li>
+        <li><b>Empresas grandes</b> com contratação em volume e prazo apertado.</li>
+        <li><b>Líderes de pessoas, cultura e operação</b> que querem decidir com critério, não com pressa.</li>
+      </ul>
+    </div>
+    <div class="time">
+      <p class="rot">Em todo o Brasil</p>
+      <p class="time-t">Atendemos empresas em todo o Brasil, com um time selecionado pelos mesmos critérios que aplicamos nos clientes.</p>
+      <p>A Perquim Tech conta com profissionais escolhidos seguindo rigorosamente os seus critérios de qualidade:</p>
+      <ul><li>Psicólogos</li><li>Analistas de RH</li><li>Desenvolvedores</li><li>Parceiros</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="sec sec-claro grade" id="cases">
+  <div class="wrap">
+    <div class="sec-cab"><p class="rot">05, Cases</p><p class="mono">sec.05 / resultados</p></div>
+    <div class="sec-intro largo">
+      <h2>Resultados reais, sem nada <em class="acento">pronto.</em></h2>
+      <p>A Perquim Tech tem infraestrutura própria, e cada projeto é ajustado à realidade do cliente: processo, critérios, sistemas e equipe. Os nomes dos clientes ficam em sigilo. Os resultados, não.</p>
+    </div>
+    <div class="cases">
+      <article class="case case-destaque">
+        <p class="rot">Case 01 · Indústria · Recrutamento e seleção em escala</p>
+        <p class="case-num"><span>100</span><i aria-hidden="true">&rarr;</i><span>500</span></p>
+        <p class="case-leg rot">contratações por mês</p>
+        <h3>Mais contratações, o mesmo time e o mesmo critério.</h3>
+        <p>Infraestrutura de recrutamento e seleção inteligente aplicada em ambiente industrial real. As contratações saíram de 100 por mês para 300, 400 e 500 todos os meses, sem aumentar o time de analistas de DRH que conduz as entrevistas. O volume subiu e o critério de avaliação não caiu.</p>
+        <p>Com IA aplicada às etapas certas, a operação ganhou produtividade e capacidade de entrega, e o turnover baixou.</p>
+      </article>
+      <article class="case">
+        <p class="rot">Case 02 · Agroindústria · Gestão sob medida</p>
+        <h3>Um sistema de gestão inteligente para a empresa inteira.</h3>
+        <p>Projeto feito em parceria com a Perfoster Group. Desenhamos um sistema de gestão que reúne as áreas da agroindústria num só lugar, construído para o processo dela, e não o contrário.</p>
+      </article>
+      <article class="case">
+        <p class="rot">Case 03 · Empresas de recrutamento · Licenciamento</p>
+        <h3>A nossa infraestrutura dentro de outras empresas de R&amp;S.</h3>
+        <p>Empresas de recrutamento e seleção licenciam a infraestrutura da Perquim Tech para rodar os próprios processos. Cada uma recebe a configuração para a sua realidade e suporte personalizado, de perto.</p>
+      </article>
+    </div>
+    <ul class="case-principios">
+      <li><b>Nada pronto.</b> Partimos da nossa infraestrutura e personalizamos para cada empresa.</li>
+      <li><b>Agentes de IA sob medida.</b> Principalmente para atendimento, aplicados ao negócio real.</li>
+      <li><b>Suporte personalizado.</b> Quem usa a nossa estrutura não fica sozinho com ela.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- QUEM SOU -->
+<section class="sec sec-escuro" id="quem-sou">
+  <div class="wrap quem">
+    <figure class="quem-foto"><img src="assets/img/juliana-blazer-jp.jpg" alt="Retrato de Juliana Perquim, fundadora da Perquim Tech" loading="lazy" width="1045" height="1306"><figcaption class="rot">Juliana Perquim, fundadora</figcaption></figure>
+    <div class="quem-txt">
+      <div class="sec-cab"><p class="rot">06, Quem sou</p><p class="mono">sec.06 / fundadora</p></div>
+      <h2>Juliana <em class="acento">Perquim</em></h2>
+      <p>Formada em Recursos Humanos e Psicologia Organizacional, com especialização em Data Science e Inteligência Artificial. Atuo na estruturação e operação de RPO e recrutamento e seleção de pessoas em larga escala e recorrência mensal, com foco em eficiência, previsibilidade e qualidade em ambientes de alto volume.</p>
+      <p>Fundei a Perquim Tech e cofundei a Perfoster Group com o objetivo de integrar operação real de recrutamento e tecnologia de sistemas proprietários, com motor de decisão baseado em inteligência artificial, tornando os processos mais escaláveis e menos dependentes de esforço manual.</p>
+      <p>Hoje, lidero operações que conectam gestão de equipes, dados e tecnologia, garantindo entregas ponta a ponta com consistência.</p>
+      <p>Acredito na tecnologia como meio para qualificar a decisão humana, não substituí-la.</p>
+      <ul class="tags">
+        <li>Psicologia Organizacional</li><li>Data Science e IA</li><li>Recrutamento em escala</li><li>Sistemas de gestão sob medida</li><li>Agentes de IA e automação</li>
+      </ul>
+      <p class="assinatura">Ofício humano. Tecnologia sob medida.</p>
+      <p class="links"><a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener">Instagram @jperquim</a><a href="https://www.linkedin.com/in/julianaperquim/" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/jjulianaperquim" target="_blank" rel="noopener">X @jjulianaperquim</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTEÚDO -->
+<section class="sec sec-areia" id="conteudo">
+  <div class="wrap">
+    <div class="sec-cab"><p class="rot">07, Conteúdo</p><p class="mono">sec.07 / @jperquim</p></div>
+    <div class="conteudo-topo">
+      <div class="sec-intro">
+        <h2>Leituras sobre empresas, pessoas e IA. Com <em class="acento">fonte.</em></h2>
+        <p>No Instagram @jperquim saem análises de histórias de negócios, IA sem hype, recrutamento, psicologia organizacional e experiência do funcionário. Fato com fonte e opinião argumentada.</p>
+      </div>
+      <a class="btn btn-preto" href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener">Seguir @jperquim <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <!-- TODO: trocar pelas imagens dos posts publicados, com link para cada post -->
+    <div class="posts">
+      <a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener"><img src="assets/img/post-01.jpg" alt="Post: Henry Ford não inventou o carro. Inventou o jeito de fazer." loading="lazy"></a>
+      <a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener"><img src="assets/img/post-02.jpg" alt="Post: Ford vendeu um carro. Inventou um processo." loading="lazy"></a>
+      <a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener"><img src="assets/img/post-04.jpg" alt="Post: Primeiro o processo. Depois a máquina." loading="lazy"></a>
+      <a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener"><img src="assets/img/post-06.jpg" alt="Post: de 12 horas para 1h30 na montagem do chassi do Model T." loading="lazy"></a>
+      <a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener"><img src="assets/img/post-09.jpg" alt="Post: o que a linha de montagem mudou." loading="lazy"></a>
+      <a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener"><img src="assets/img/post-14.jpg" alt="Post: antes da ferramenta, o processo." loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="sec sec-terracota" id="contato">
+  <div class="wrap contato">
+    <div class="contato-txt">
+      <div class="sec-cab"><p class="rot">08, Contato</p><p class="mono">sec.08 / conversa</p></div>
+      <h2>Conte quantas pessoas você precisa <em class="acento">contratar.</em></h2>
+      <p>A primeira conversa serve para entender como a sua empresa contrata hoje. Sem proposta pronta e sem pacote fechado.</p>
+      <a class="btn btn-preto btn-grande" id="btn-whatsapp" data-whatsapp href="#">Falar no WhatsApp <span aria-hidden="true">&rarr;</span></a>
+      <p class="mono contato-obs">Abre uma conversa com a Juliana, com uma mensagem pronta.</p>
+    </div>
+    <!-- TODO: trocar SEU_ID_FORMSPREE pelo ID do formulário no Formspree (ou outro serviço) -->
+    <form class="form" id="form-contato" action="https://formspree.io/f/SEU_ID_FORMSPREE" method="POST">
+      <p class="rot">Ou deixe uma mensagem</p>
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>Empresa<input name="empresa" required autocomplete="organization"></label>
+      <label>E-mail ou WhatsApp para retorno<input name="contato" required></label>
+      <label>Tamanho da equipe
+        <select name="tamanho_equipe" required>
+          <option value="">Selecione</option><option>Até 20 pessoas</option><option>21 a 100 pessoas</option><option>101 a 500 pessoas</option><option>501 a 1.000 pessoas</option><option>Mais de 1.000 pessoas</option>
+        </select>
+      </label>
+      <label>Desafio<textarea name="desafio" rows="4" required placeholder="Ex.: precisamos contratar para a área de atendimento, com prazo apertado."></textarea></label>
+      <input type="text" name="_gotcha" class="sr" tabindex="-1" autocomplete="off">
+      <button class="btn btn-tijolo" type="submit">Enviar mensagem <span aria-hidden="true">&rarr;</span></button>
+      <p class="mono form-status" role="status" aria-live="polite"></p>
+      <p class="mono form-lgpd">Seus dados são usados só para responder ao seu contato.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape-in">
+    <div><a class="marca" href="#topo"><img src="assets/img/jp-claro.svg" alt="" width="34" height="34"><span>Perquim</span></a>
+      <p class="rodape-tag">Ofício humano. Tecnologia sob medida.</p>
+      <p class="rodape-desc">Empresa de tecnologia em inteligência artificial, pessoas e psicologia organizacional.</p></div>
+    <nav class="rodape-nav" aria-label="Rodapé"><a href="#solucoes">Soluções</a><a href="#ia">IA</a><a href="#esteira">Método</a><a href="#capacidade">Capacidade</a><a href="#cases">Cases</a><a href="#quem-sou">Quem sou</a><a href="#conteudo">Conteúdo</a><a href="#contato">Contato</a></nav>
+    <div class="rodape-meta mono"><p>perquim.com.br</p><p><a href="https://www.instagram.com/jperquim/" target="_blank" rel="noopener">Instagram @jperquim</a></p><p><a href="https://www.linkedin.com/in/julianaperquim/" target="_blank" rel="noopener">LinkedIn</a></p><p>&copy; <span id="ano">2026</span> Perquim</p></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
